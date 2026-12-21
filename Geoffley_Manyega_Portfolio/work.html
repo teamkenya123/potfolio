@@ -1,0 +1,64 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selected Work | Geoffley Manyega Angwenyi</title>
+<meta name="description" content="Case studies and completed projects by Geoffley Manyega Angwenyi.">
+<meta name="theme-color" content="#ffb703">
+<meta property="og:title" content="Selected Work | Geoffley Manyega Angwenyi">
+<meta property="og:description" content="Case studies and completed projects by Geoffley Manyega Angwenyi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5a1f'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' text-anchor='middle' fill='%231a1446'%3EGM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Geoffley Manyega, home"><span>GM</span>Geoffley Manyega</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav">
+  <a href="index.html" data-p="home">Home</a>
+    <a href="services.html" data-p="services">Services</a><a href="work.html" aria-current="page">Work</a><a href="about.html" data-p="about">About</a>
+    <a href="research.html" data-p="research">Research</a><a class="cta" href="contact.html" data-p="contact">Start a project</a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Selected work</h1><p class="lead">Working tools I built to show each service in action. Try them: everything below runs live in your browser.</p></div></section>
+<section class="section"><div class="wrap">
+<p class="intro-note">These are live demos I built, not client projects. Real client case studies are added here as projects are completed and cleared for sharing.</p>
+<div class="demos">
+
+<article class="demo" id="stock"><div class="demo-info"><span class="chip">Live demo &middot; Web &amp; Software</span><h3>Stock manager</h3><p>A small business system: add items, record sales and see what is running low. Try selling the pens.</p><a class="btn" href="contact.html?service=Web%20%26%20Software%20Development">Request something like this</a></div>
+<div class="demo-tool"><form id="stockForm" class="row"><input id="sName" placeholder="Item name" aria-label="Item name"><input id="sQty" type="number" min="0" value="10" aria-label="Quantity"><button class="btn sm" type="submit">Add item</button></form><table id="stockTable"><thead><tr><th>Item</th><th>Stock</th><th></th></tr></thead><tbody></tbody></table></div></article>
+
+<article class="demo" id="ctrl"><div class="demo-info"><span class="chip">Live demo &middot; Engineering &amp; MATLAB</span><h3>Step-response simulator</h3><p>Change the damping ratio and natural frequency of a second-order system and watch overshoot and settling time change. Download the matching MATLAB script.</p><a class="btn" href="contact.html?service=Engineering%20%26%20MATLAB">Request something like this</a></div>
+<div class="demo-tool"><label>Damping ratio: <b id="zv"></b><input id="zeta" type="range" min="0.1" max="1.5" step="0.05" value="0.4"></label><label>Natural frequency (rad/s): <b id="wv"></b><input id="wn" type="range" min="1" max="10" step="0.5" value="4"></label><canvas id="chart" width="480" height="210" role="img" aria-label="Step response chart"></canvas><p class="out" id="ctrlOut"></p><button class="btn sm" type="button" id="m">Download MATLAB script</button></div></article>
+
+<article class="demo" id="logo"><div class="demo-info"><span class="chip">Live demo &middot; Graphic Design</span><h3>Logo maker</h3><p>Type a business name, pick a colour and get a clean vector logo you can download as an SVG file.</p><a class="btn" href="contact.html?service=Graphic%20Design%20%26%20Branding">Request something like this</a></div>
+<div class="demo-tool"><label>Business name<input id="lname" maxlength="18" value="Savanna Coffee"></label><label>Colour<select id="lcol"><option value="#ffb703">Gold</option><option value="#ff5a1f">Orange</option><option value="#2bb673">Green</option><option value="#7b5cff">Violet</option></select></label><div id="lprev" class="lprev"></div><button class="btn sm" type="button" id="lsvg">Download SVG</button></div></article>
+
+<article class="demo" id="data"><div class="demo-info"><span class="chip">Live demo &middot; Data &amp; Research</span><h3>Quick statistics</h3><p>Paste any list of numbers to get the mean, median, standard deviation and a histogram, the first step of any analysis.</p><a class="btn" href="contact.html?service=Data%20%26%20Research%20Support">Request something like this</a></div>
+<div class="demo-tool"><label>Numbers (separate with commas or spaces)<textarea id="dIn" rows="3">12, 15, 14, 18, 22, 19, 25, 17, 16, 21, 30, 14</textarea></label><p class="out" id="dOut"></p><div class="bars" id="bars"></div></div></article>
+
+<article class="demo" id="cal"><div class="demo-info"><span class="chip">Live demo &middot; Digital Marketing</span><h3>30-day content calendar</h3><p>Choose a business type and posting rhythm to get a ready-made month of post themes, with a CSV download for your scheduler.</p><a class="btn" href="contact.html?service=Digital%20Marketing%20%26%20Social%20Media">Request something like this</a></div>
+<div class="demo-tool"><div class="row"><label>Business type<select id="cType"><option>Retail</option><option>Restaurant</option><option>Services</option></select></label><label>Posts per week<select id="cPer"><option value="3">3</option><option value="5" selected>5</option><option value="7">7</option></select></label></div><ol id="cList" class="clist"></ol><button class="btn sm" type="button" id="ccsv">Download CSV</button></div></article>
+
+<article class="demo" id="roi"><div class="demo-info"><span class="chip">Live demo &middot; IT Consultancy</span><h3>Automation savings calculator</h3><p>Estimate what automating a repeated task would save and how soon it pays for itself. This is how I build the business case before recommending a tool.</p><a class="btn" href="contact.html?service=Business%20%26%20IT%20Consultancy">Request something like this</a></div>
+<div class="demo-tool"><div class="row"><label>Staff doing the task<input id="rStaff" type="number" min="0" value="4"></label><label>Hours per person per week<input id="rHrs" type="number" min="0" value="5"></label></div><div class="row"><label>Cost per hour<input id="rCost" type="number" min="0" value="10"></label><label>Time saved (%)<input id="rPct" type="number" min="0" max="100" value="60"></label></div><label>One-off setup cost<input id="rSetup" type="number" min="0" value="1500"></label><p class="out" id="rOut"></p></div></article>
+
+<article class="demo" id="ss"><div class="demo-info"><span class="chip">Live demo &middot; Research Support</span><h3>Sample-size calculator</h3><p>A question every degree, master's and PhD student faces: how many respondents do I need? This uses Cochran's formula with an optional population correction.</p><a class="btn" href="contact.html?service=Academic%20Research%20Support">Request research support</a></div>
+<div class="demo-tool"><div class="row"><label>Confidence level<select id="zC"><option value="90">90%</option><option value="95" selected>95%</option><option value="99">99%</option></select></label><label>Margin of error (%)<input id="zE" type="number" min="1" max="20" value="5"></label></div><div class="row"><label>Expected proportion (%)<input id="zP" type="number" min="1" max="99" value="50"></label><label>Population size (optional)<input id="zN" type="number" min="0" placeholder="Unknown"></label></div><p class="out" id="zOut"></p></div></article>
+
+</div></div></section>
+<section class="band"><div class="wrap band-in"><h2>Want a tool like these built for you?</h2><a class="btn dark" href="contact.html">Start a project</a></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in"><div><b>Geoffley Manyega Angwenyi</b><br>Software Developer &amp; Digital Solutions Specialist</div>
+  <div class="foot-links"><a href="mailto:manyegaassignments@gmail.com">manyegaassignments@gmail.com</a><a href="https://wa.me/254790387706" target="_blank" rel="noopener">WhatsApp +254 790 387 706</a><span>&copy; <span id="year"></span> All rights reserved</span></div></div>
+</footer>
+<script src="script.js"></script>
+<script src="work.js"></script>
+</body>
+</html>
